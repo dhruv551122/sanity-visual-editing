@@ -14,6 +14,8 @@ import {schema} from './sanity/schemaTypes'
 import {structure} from './sanity/structure'
 import { presentationTool } from 'sanity/presentation'
 import {media} from 'sanity-plugin-media'
+import {colorInput} from '@sanity/color-input'
+import {codeInput} from '@sanity/code-input'
 
 export default defineConfig({
   basePath: '/studio',
@@ -35,5 +37,7 @@ export default defineConfig({
     // https://www.sanity.io/docs/the-vision-plugin
     // visionTool({defaultApiVersion: apiVersion}),
     media(),
+    colorInput(),
+    codeInput(),
   ],
 })
